@@ -2,7 +2,7 @@
 
 **Data Scientist & ML/LLM Engineer** based in Manchester, UK.
 
-I build production-ready machine learning systems, scalable NLP pipelines, and agentic workflows that solve real business problems across payments, energy, utilities, and logistics. My work spans **predictive modelling**, **experiment design**, **NLP automation**, **MLOps**, and **LLM fine-tuning** — with a strong focus on measurable impact, reliability, and operational efficiency.
+I build production-ready machine learning systems, scalable NLP pipelines, and agentic workflows that solve real business problems across payments, energy, utilities, and logistics. My work spans **predictive modelling**, **experiment design**, **NLP automation**, **MLOps**, **LLM safety**, **Multi‑agent evaluation**, and **LLM fine-tuning** - with a strong focus on measurable impact, reliability, and operational efficiency.
 
 ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
 ![scikit--learn](https://img.shields.io/badge/-scikit--learn-black?style=flat-square&logo=scikitlearn)
