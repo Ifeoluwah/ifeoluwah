@@ -1,6 +1,6 @@
 # Hi, I'm Ifeoluwa Jayeola
 
-**Data Scientist & ML/LLM Engineer** based in Manchester, UK.
+**Senior AI & ML Engineer** based in Manchester, UK.
 
 I build production-ready machine learning systems, scalable NLP pipelines, and agentic workflows that solve real business problems across payments, energy, utilities, and logistics. My work spans **predictive modelling**, **experiment design**, **NLP automation**, **MLOps**, **LLM safety**, **Multi‑agent evaluation**, and **LLM fine-tuning** - with a strong focus on measurable impact, reliability, and operational efficiency.
 
